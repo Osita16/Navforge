@@ -122,7 +122,7 @@ source install/setup.bash
 ### 2️⃣ Launch Simulation
 
 ```bash
-ros2 launch navforge_bringup simulation.launch.py
+ros2 launch navforge_description display.launch.py
 ```
 
 ### 3️⃣ Run SLAM
